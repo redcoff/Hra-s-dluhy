@@ -1,0 +1,4 @@
+# Godot 3 import cache (regenerated when the project is opened) and exports
+.import/
+export/
+*.tmp
